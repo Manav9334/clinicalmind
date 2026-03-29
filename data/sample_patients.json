@@ -1,0 +1,102 @@
+[
+  {
+    "patient_id": "P0000",
+    "age": 69,
+    "gender": "F",
+    "admission_date": "2023-05-19 00:00:00",
+    "length_of_stay": 10,
+    "readmitted_30d": 1,
+    "primary_diagnosis": "pulmonary embolism",
+    "clinical_note": "chest pain for 1 week. Background of hypertension. Labs: leukocytosis. Diagnosis: pulmonary embolism. Recommended broad-spectrum antibiotics."
+  },
+  {
+    "patient_id": "P0001",
+    "age": 32,
+    "gender": "F",
+    "admission_date": "2023-12-22 00:00:00",
+    "length_of_stay": 3,
+    "readmitted_30d": 0,
+    "primary_diagnosis": "decompensated heart failure",
+    "clinical_note": "chest pain for overnight. Background of atrial fibrillation. Labs: hyperglycaemia. Diagnosis: pulmonary embolism. Recommended supplemental oxygen."
+  },
+  {
+    "patient_id": "P0002",
+    "age": 89,
+    "gender": "M",
+    "admission_date": "2023-11-29 00:00:00",
+    "length_of_stay": 13,
+    "readmitted_30d": 1,
+    "primary_diagnosis": "acute exacerbation of COPD",
+    "clinical_note": "Patient presents with chest pain. History of hypertension. Vitals stable. Labs show raised troponin. Assessment: decompensated heart failure. Plan: supplemental oxygen."
+  },
+  {
+    "patient_id": "P0003",
+    "age": 78,
+    "gender": "M",
+    "admission_date": "2023-09-16 00:00:00",
+    "length_of_stay": 8,
+    "readmitted_30d": 1,
+    "primary_diagnosis": "decompensated heart failure",
+    "clinical_note": "shortness of breath for 1 week. Background of atrial fibrillation. Labs: raised CRP. Diagnosis: pulmonary embolism. Recommended anticoagulation."
+  },
+  {
+    "patient_id": "P0004",
+    "age": 38,
+    "gender": "M",
+    "admission_date": "2023-06-10 00:00:00",
+    "length_of_stay": 30,
+    "readmitted_30d": 0,
+    "primary_diagnosis": "sepsis",
+    "clinical_note": "Chief complaint: dizziness. PMH: COPD. Physical exam notable for bilateral crackles. Impression: ACS. Management: broad-spectrum antibiotics."
+  },
+  {
+    "patient_id": "P0005",
+    "age": 41,
+    "gender": "F",
+    "admission_date": "2023-06-27 00:00:00",
+    "length_of_stay": 2,
+    "readmitted_30d": 0,
+    "primary_diagnosis": "sepsis",
+    "clinical_note": "Chief complaint: fever and chills. PMH: type 2 diabetes. Physical exam notable for tachycardia. Impression: decompensated heart failure. Management: IV diuretics."
+  },
+  {
+    "patient_id": "P0006",
+    "age": 20,
+    "gender": "F",
+    "admission_date": "2023-01-10 00:00:00",
+    "length_of_stay": 7,
+    "readmitted_30d": 0,
+    "primary_diagnosis": "decompensated heart failure",
+    "clinical_note": "Chief complaint: chest pain. PMH: COPD. Physical exam notable for distended abdomen. Impression: ACS. Management: insulin drip."
+  },
+  {
+    "patient_id": "P0007",
+    "age": 39,
+    "gender": "M",
+    "admission_date": "2023-09-18 00:00:00",
+    "length_of_stay": 2,
+    "readmitted_30d": 0,
+    "primary_diagnosis": "pulmonary embolism",
+    "clinical_note": "abdominal pain for 3 hours. Background of CKD stage 3. Labs: elevated creatinine. Diagnosis: acute exacerbation of COPD. Recommended supplemental oxygen."
+  },
+  {
+    "patient_id": "P0008",
+    "age": 70,
+    "gender": "M",
+    "admission_date": "2023-05-18 00:00:00",
+    "length_of_stay": 3,
+    "readmitted_30d": 1,
+    "primary_diagnosis": "acute exacerbation of COPD",
+    "clinical_note": "dizziness for 2 days. Background of obesity. Labs: hyperglycaemia. Diagnosis: pneumonia. Recommended cardiology consult."
+  },
+  {
+    "patient_id": "P0009",
+    "age": 19,
+    "gender": "F",
+    "admission_date": "2023-06-21 00:00:00",
+    "length_of_stay": 4,
+    "readmitted_30d": 1,
+    "primary_diagnosis": "decompensated heart failure",
+    "clinical_note": "Patient presents with fatigue. History of type 2 diabetes. Vitals stable. Labs show leukocytosis. Assessment: ACS. Plan: broad-spectrum antibiotics."
+  }
+]

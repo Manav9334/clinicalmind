@@ -1,0 +1,33 @@
+venv/
+__pycache__/
+*.pyc
+*.pkl
+*.egg-info/
+.env
+.DS_Store
+
+# Data (generated locally)
+data/patients.csv
+data/labs.csv
+data/vitals.csv
+
+# MLflow
+mlruns/
+mlflow.db
+
+# FAISS index (large binary)
+agent/faiss_index/
+
+# React build
+dashboard/node_modules/
+dashboard/build/
+
+# Models (large binaries)
+models/*.pkl
+
+# Logs
+*.log
+venv/
+__pycache__/
+*.pyc
+mlruns/
